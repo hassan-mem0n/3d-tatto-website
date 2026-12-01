@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INK LEGACY — Premium Tattoo Studio | Ink Is Forever</title>
+<meta name="description" content="INK LEGACY is a luxury tattoo studio. Realism, Japanese, Black & Grey, Traditional and more — 100% custom artwork by 10+ professional artists. Book your session.">
+<meta name="theme-color" content="#080808">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@300;400;500;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--black:#080808;--white:#F5F5F5;--red:#B00020;--gold:#D4AF37;--line:rgba(212,175,55,.28);--display:'Syne',system-ui,sans-serif;--serif:'Cormorant Garamond',Georgia,serif;--body:'Manrope',system-ui,sans-serif;--pad:clamp(20px,5vw,80px)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}.lenis.lenis-stopped{overflow:hidden}
+body{background:var(--black);color:var(--white);font-family:var(--body);font-weight:400;line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+svg{display:block}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.skip{position:fixed;left:12px;top:-60px;z-index:1000;background:var(--gold);color:var(--black);padding:10px 16px;font-weight:700;transition:top .2s}.skip:focus{top:12px}
+.grain{position:fixed;inset:-50%;z-index:90;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 1s steps(6) infinite}
+@keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-3%,2%)}40%{transform:translate(2%,-3%)}60%{transform:translate(-2%,-1%)}80%{transform:translate(3%,3%)}100%{transform:translate(0,0)}}
+.ch{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}.ch>span{display:inline-block;will-change:transform}
+.wd{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.12em;margin-bottom:-.12em}.wd>span{display:inline-block;will-change:transform}
+.eyebrow{font-family:var(--body);font-size:.75rem;letter-spacing:.38em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:14px}
+.eyebrow::before{content:"";width:46px;height:1px;background:var(--gold)}
+.h2{font-family:var(--display);font-weight:800;text-transform:uppercase;line-height:.92;letter-spacing:-.02em;font-size:clamp(2.6rem,7.4vw,7.2rem)}
+.h2 em{font-family:var(--serif);font-style:italic;font-weight:500;text-transform:none;color:var(--gold);letter-spacing:0}
+.lead{font-family:var(--serif);font-size:clamp(1.25rem,2vw,1.7rem);line-height:1.4;color:rgba(245,245,245,.78)}
+/* buttons */
+.btn{--bx:0px;--by:0px;position:relative;display:inline-flex;align-items:center;gap:14px;padding:18px 34px;font-family:var(--body);font-weight:700;font-size:.78rem;letter-spacing:.26em;text-transform:uppercase;border:1px solid var(--gold);color:var(--white);overflow:hidden;isolation:isolate;transition:color .4s,box-shadow .4s}
+.btn::before{content:"";position:absolute;inset:0;background:var(--gold);transform:translateY(101%);transition:transform .5s cubic-bezier(.7,0,.2,1);z-index:-1}
+.btn:hover{color:var(--black);box-shadow:0 0 36px rgba(212,175,55,.45)}.btn:hover::before{transform:none}
+.btn--red{background:linear-gradient(120deg,var(--red),#7d0017);border-color:var(--red);box-shadow:0 0 30px rgba(176,0,32,.55),inset 0 0 0 1px rgba(212,175,55,.25)}
+.btn--red:hover{box-shadow:0 0 50px rgba(176,0,32,.8),0 0 30px rgba(212,175,55,.5)}
+.btn .arr{width:22px;height:10px;transition:transform .4s}.btn:hover .arr{transform:translateX(6px)}
+.btn--lg{padding:24px 48px;font-size:.9rem}
+.glow-pulse{animation:glowp 2.8s ease-in-out infinite}
+@keyframes glowp{0%,100%{box-shadow:0 0 22px rgba(176,0,32,.55),0 0 0 0 rgba(212,175,55,0)}50%{box-shadow:0 0 54px rgba(176,0,32,.9),0 0 34px rgba(212,175,55,.55)}}
+/* cursor */
+.cur,.cur-glow{position:fixed;left:0;top:0;pointer-events:none;z-index:2000;border-radius:50%;transform:translate(-50%,-50%);opacity:0}
+.cur{width:7px;height:7px;background:var(--white);mix-blend-mode:difference}
+.cur-glow{width:46px;height:46px;border:1px solid rgba(176,0,32,.9);background:radial-gradient(circle,rgba(176,0,32,.5),rgba(176,0,32,0) 70%);box-shadow:0 0 30px rgba(176,0,32,.55);transition:width .35s,height .35s,background .35s}
+.cur-glow.on{width:86px;height:86px;border-color:var(--gold);background:radial-gradient(circle,rgba(212,175,55,.25),rgba(176,0,32,.3) 60%,rgba(176,0,32,0) 72%)}
+@media (hover:hover) and (pointer:fine){body.has-cursor,body.has-cursor a,body.has-cursor button{cursor:none}}
+/* loader */
+.loader{position:fixed;inset:0;z-index:3000;background:var(--black);display:grid;place-items:center}
+.loader__in{text-align:center}
+.loader__logo{font-family:var(--display);font-weight:800;font-size:clamp(2rem,6vw,4rem);letter-spacing:.2em}.loader__logo b{color:var(--gold)}
+.loader__bar{width:min(260px,60vw);height:1px;background:rgba(255,255,255,.12);margin:26px auto 12px;overflow:hidden}.loader__bar i{display:block;height:100%;background:linear-gradient(90deg,var(--red),var(--gold));transform:scaleX(0);transform-origin:left}
+.loader__n{font-size:.75rem;letter-spacing:.4em;color:rgba(245,245,245,.6)}
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:26px var(--pad);transition:background .5s,padding .5s,backdrop-filter .5s,border-color .5s;border-bottom:1px solid transparent}
+.nav.scrolled{background:rgba(8,8,8,.86);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);padding-top:14px;padding-bottom:14px;border-bottom-color:var(--line)}
+.logo{font-family:var(--display);font-weight:800;font-size:1.25rem;letter-spacing:.22em;display:flex;align-items:center;gap:10px}.logo b{color:var(--gold);font-weight:800}
+.logo svg{width:26px;height:26px}
+.nav__links{display:flex;gap:clamp(18px,2.6vw,44px);list-style:none}
+.nav__links a{position:relative;font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;font-weight:500;padding:8px 0;color:rgba(245,245,245,.85);transition:color .3s}
+.nav__links a::after{content:"";position:absolute;left:0;right:100%;bottom:2px;height:1px;background:var(--gold);transition:right .4s}
+.nav__links a:hover,.nav__links a.act{color:var(--gold)}.nav__links a:hover::after,.nav__links a.act::after{right:0}
+.nav__book{padding:13px 26px;font-size:.72rem}
+.burger{display:none;width:44px;height:44px;position:relative;z-index:120}
+.burger i{position:absolute;left:10px;right:10px;height:1.5px;background:var(--white);transition:transform .4s,top .4s}.burger i:nth-child(1){top:17px}.burger i:nth-child(2){top:26px}
+.burger[aria-expanded=true] i:nth-child(1){top:21px;transform:rotate(45deg)}.burger[aria-expanded=true] i:nth-child(2){top:21px;transform:rotate(-45deg)}
+.menu{position:fixed;inset:0;z-index:110;background:rgba(8,8,8,.97);display:flex;flex-direction:column;justify-content:center;padding:var(--pad);gap:6px;clip-path:circle(0 at calc(100% - 40px) 40px);transition:clip-path .8s cubic-bezier(.7,0,.2,1);visibility:hidden}
+.menu.open{clip-path:circle(150% at calc(100% - 40px) 40px);visibility:visible}
+.menu a{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(2rem,9vw,3.4rem);line-height:1.15}.menu a:hover{color:var(--gold)}
+.menu .btn{margin-top:26px;align-self:flex-start;font-size:.8rem}
+/* hero */
+.hero{position:relative;height:100vh;height:100svh;min-height:640px;overflow:hidden;background:radial-gradient(ellipse at 70% 40%,rgba(176,0,32,.28),transparent 55%),radial-gradient(ellipse at 20% 100%,rgba(212,175,55,.1),transparent 50%),var(--black)}
+#heroCanvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero__fallback{display:none;position:absolute;right:6%;top:10%;width:min(46vw,520px);aspect-ratio:200/260;opacity:.9}.nogl .hero__fallback{display:block}
+.hero__vig{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(8,8,8,.55),transparent 22%,transparent 55%,var(--black) 100%)}
+.hero__content{position:absolute;left:var(--pad);right:var(--pad);bottom:clamp(70px,11vh,120px);z-index:2;pointer-events:none}
+.hero__content>*{pointer-events:auto}
+.hero h1{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(3.2rem,12.2vw,13rem);line-height:.84;letter-spacing:-.035em;margin-bottom:clamp(18px,3vh,34px);pointer-events:none}
+.hero h1 .l2{display:block;color:var(--gold)}
+.hero h1 .l2,.hero h1 .l2 .wd>span,.cta h2 .g,.cta h2 .g .wd>span{background:linear-gradient(100deg,#f5e3a1 0%,var(--gold) 40%,#8a6a14 70%,var(--gold) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.hero h1 .l2 .wd,.cta h2 .g .wd{background:none}
+.hero__row{display:flex;flex-wrap:wrap;gap:28px 60px;align-items:flex-end;justify-content:space-between}
+.hero__sub{font-family:var(--serif);font-style:italic;font-size:clamp(1.15rem,2vw,1.75rem);max-width:30ch;color:rgba(245,245,245,.88)}
+.hero__cta{display:flex;flex-wrap:wrap;gap:16px}
+.hero__side{position:absolute;right:var(--pad);top:50%;z-index:2;writing-mode:vertical-rl;font-size:.68rem;letter-spacing:.4em;text-transform:uppercase;color:rgba(245,245,245,.55);transform:translateY(-50%) rotate(180deg)}
+.hero__scroll{display:none!important;position:absolute;left:var(--pad);top:50%;z-index:2;writing-mode:vertical-rl;transform:rotate(180deg) translateY(50%);font-size:.68rem;letter-spacing:.4em;text-transform:uppercase;color:rgba(245,245,245,.55);display:flex;align-items:center;gap:14px}
+.hero__scroll::after{content:"";width:1px;height:60px;background:linear-gradient(var(--gold),transparent);animation:drop 2s ease-in-out infinite}
+@keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+/* marquee */
+.marquee{border-block:1px solid var(--line);overflow:hidden;padding:26px 0;background:#0b0b0b;position:relative;z-index:2}
+.marquee__t{display:flex;width:max-content;animation:mq 38s linear infinite}
+.marquee span{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(2rem,5vw,4.6rem);letter-spacing:-.01em;padding-right:.6em;-webkit-text-stroke:1px rgba(245,245,245,.55);color:transparent;white-space:nowrap}
+.marquee span i{font-style:normal;color:var(--red);-webkit-text-stroke:0;padding-left:.6em}
+.marquee span:nth-child(even){-webkit-text-stroke:0;color:var(--gold)}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* about */
+.about{padding:clamp(100px,16vw,220px) var(--pad);display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(40px,7vw,120px);align-items:center;position:relative}
+.about__txt .h2{margin:26px 0 36px;font-size:clamp(2.2rem,5.6vw,5.4rem)}
+.about__st{font-family:var(--serif);font-size:clamp(1.5rem,3vw,2.6rem);line-height:1.25}
+.about__st span{opacity:.18}
+.about__more{margin-top:40px;display:flex;gap:30px;flex-wrap:wrap}
+.about__more div{border-left:1px solid var(--gold);padding-left:18px;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(245,245,245,.7)}.about__more b{display:block;font-family:var(--display);font-size:1.6rem;color:var(--gold);letter-spacing:0}
+.about__vis{position:relative;aspect-ratio:4/5}
+.frame{position:relative;overflow:hidden;border:1px solid var(--line);background:#0c0c0c}
+.frame svg{width:100%;height:100%}
+.about__vis .frame{position:absolute;inset:0 0 10% 10%}
+.about__vis .frame2{position:absolute;left:0;bottom:0;width:46%;aspect-ratio:1;border-color:var(--gold);box-shadow:0 0 50px rgba(176,0,32,.4)}
+.about__vis::before{content:"EST. 2009";position:absolute;right:-6px;top:50%;writing-mode:vertical-rl;font-size:.68rem;letter-spacing:.4em;color:var(--gold);z-index:3}
+/* horizontal sections */
+.hsec{position:relative;height:100vh;height:100svh;overflow:hidden;background:var(--black)}
+.h-track{display:flex;align-items:center;height:100%;width:max-content;gap:clamp(24px,4vw,64px);padding:0 var(--pad);will-change:transform}
+.h-track>*{flex:none}
+.h-progress{position:absolute;left:var(--pad);right:var(--pad);bottom:26px;height:1px;background:rgba(245,245,245,.14);z-index:5}.h-progress i{display:block;height:100%;background:linear-gradient(90deg,var(--red),var(--gold));transform:scaleX(0);transform-origin:left}
+.h-hint{position:absolute;right:var(--pad);bottom:38px;font-size:.68rem;letter-spacing:.34em;text-transform:uppercase;color:rgba(245,245,245,.5);z-index:5}
+.panel-intro{width:min(86vw,560px);padding-top:6vh}
+.panel-intro .h2{margin:22px 0 26px}.panel-intro .lead{max-width:30ch}
+.acard{position:relative;width:clamp(270px,30vw,500px);height:min(68vh,640px);display:flex;flex-direction:column}
+.acard .media{position:relative;flex:1;overflow:hidden;border:1px solid var(--line)}
+.acard .hpar{position:absolute;top:0;bottom:0;left:-10%;width:120%}.acard .hpar svg{width:100%;height:100%}
+.acard .media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(8,8,8,.85));pointer-events:none}
+.acard:hover .media{border-color:var(--gold);box-shadow:0 0 60px rgba(176,0,32,.35)}
+.acard .cap{display:flex;justify-content:space-between;align-items:baseline;padding-top:16px;gap:12px}
+.acard h3{font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:1.15rem;letter-spacing:.04em}
+.acard .no{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:1.4rem}
+.acard:nth-child(even){margin-top:8vh}.acard:nth-child(odd){margin-top:-6vh}
+.photo-panel{position:relative;width:100vw;height:100%;margin:0 calc(var(--pad) * -1) 0 0;overflow:hidden}
+.photo-panel .hpar{position:absolute;inset:0 -6%}.photo-panel svg{width:100%;height:100%}
+.photo-panel__t{position:absolute;left:var(--pad);bottom:12vh;z-index:2;max-width:min(90vw,820px)}
+.photo-panel__t .h2{font-size:clamp(2.4rem,6.6vw,6.4rem)}
+.photo-panel::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,8,8,.85),transparent 60%),linear-gradient(0deg,rgba(8,8,8,.9),transparent 45%);pointer-events:none}
+.panel-end{width:min(80vw,420px)}
+.panel-end .h2{font-size:clamp(2rem,4vw,3.6rem)}
+/* showcase */
+.showcase{position:relative;height:100vh;height:100svh;overflow:hidden;background:radial-gradient(ellipse at 65% 50%,rgba(176,0,32,.22),transparent 60%),#060606}
+#scCanvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.showcase__ui{position:absolute;inset:0;pointer-events:none;padding:clamp(90px,14vh,140px) var(--pad) clamp(30px,6vh,70px);display:flex;flex-direction:column;justify-content:space-between}
+.showcase__ui .h2{font-size:clamp(2.2rem,5.4vw,5.2rem);margin-top:20px;max-width:9ch}
+.sc-steps{position:relative;min-height:150px;max-width:min(92vw,420px)}
+.sc-step{position:absolute;left:0;right:0;top:0;opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}.sc-step.on{opacity:1;transform:none}
+.sc-step b{display:block;font-family:var(--display);font-size:1.5rem;text-transform:uppercase;color:var(--gold);margin-bottom:6px}.sc-step p{color:rgba(245,245,245,.75);font-size:.95rem}
+.sc-dots{position:absolute;right:var(--pad);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:14px;font-size:.7rem;letter-spacing:.3em;color:rgba(245,245,245,.45)}
+.sc-dots span{display:flex;align-items:center;gap:12px;justify-content:flex-end;transition:color .4s}.sc-dots span::after{content:"";width:28px;height:1px;background:currentColor;transition:width .4s}.sc-dots .on{color:var(--gold)}.sc-dots .on::after{width:56px}
+.showcase__fb{display:none;position:absolute;inset:0;place-items:center}.nogl .showcase__fb{display:grid}.showcase__fb svg{width:min(50vw,420px)}
+/* styles */
+.sec-head{padding:0 var(--pad)}
+.styles .h-track{gap:clamp(18px,2.4vw,36px)}
+.styles .panel-intro{width:min(86vw,520px)}
+.scard{position:relative;width:clamp(250px,24vw,370px);height:min(66vh,600px);border:1px solid var(--line);background:#0b0b0b;display:flex;flex-direction:column;overflow:hidden;transform-style:preserve-3d;transition:border-color .4s,box-shadow .5s}
+.scard .art{flex:1;position:relative;overflow:hidden}.scard .art svg{width:100%;height:100%;transition:transform 1.1s cubic-bezier(.2,.7,.2,1),filter .6s}
+.scard:hover{border-color:var(--red);box-shadow:0 0 0 1px var(--red),0 0 70px rgba(176,0,32,.65),0 0 30px rgba(176,0,32,.35) inset}
+.scard:hover .art svg{transform:scale(1.12) rotate(-1.5deg);filter:saturate(1.3) drop-shadow(0 0 18px rgba(176,0,32,.8))}
+.scard .tx{padding:22px 22px 24px;position:relative}.scard .n{position:absolute;right:20px;top:20px;font-family:var(--serif);font-style:italic;color:rgba(245,245,245,.45)}
+.scard h3{font-family:var(--display);font-weight:800;text-transform:uppercase;color:var(--gold);font-size:clamp(1.3rem,1.8vw,1.7rem);line-height:1.05;letter-spacing:.01em;text-shadow:0 0 20px rgba(212,175,55,.25)}
+.scard p{font-size:.84rem;color:rgba(245,245,245,.65);margin-top:8px;max-width:30ch}
+/* artists */
+.artists .h-track{gap:clamp(18px,2.4vw,36px)}
+.artist{position:relative;width:clamp(270px,27vw,400px);height:min(70vh,640px);overflow:hidden;border:1px solid var(--line);background:#0a0a0a}
+.artist .pt{position:absolute;inset:0;transition:transform 1.3s cubic-bezier(.2,.7,.2,1)}.artist .pt svg{width:100%;height:100%}
+.artist:hover .pt{transform:scale(1.1)}.artist:hover{border-color:var(--gold);box-shadow:0 0 60px rgba(212,175,55,.2)}
+.artist::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,8,8,.96) 8%,rgba(8,8,8,.25) 50%,transparent);pointer-events:none}
+.artist__info{position:absolute;left:0;right:0;bottom:0;padding:24px;z-index:2;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.artist:hover .artist__info{transform:translateY(-8px)}
+.artist h3{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(1.3rem,1.9vw,1.8rem);line-height:1}
+.artist .spec{font-family:var(--serif);font-style:italic;font-size:1.25rem;color:var(--gold);margin:6px 0 14px}
+.artist .meta{display:flex;justify-content:space-between;align-items:center;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(245,245,245,.7);border-top:1px solid var(--line);padding-top:14px}
+.ig{width:40px;height:40px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;transition:background .3s,border-color .3s,color .3s}.ig:hover{background:var(--gold);color:var(--black);border-color:var(--gold)}.ig svg{width:17px;height:17px}
+/* gallery */
+.gallery{padding:clamp(100px,14vw,200px) var(--pad)}
+.gallery__head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:clamp(36px,6vw,80px)}
+.gallery__head .lead{max-width:34ch}
+.masonry{columns:3;column-gap:clamp(12px,1.6vw,24px)}
+.g-item{position:relative;display:block;width:100%;margin-bottom:clamp(12px,1.6vw,24px);break-inside:avoid;overflow:hidden;border:1px solid rgba(212,175,55,.16);background:#0b0b0b;aspect-ratio:var(--ar,3/4)}
+.g-item svg{width:100%;height:100%;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.g-item:hover svg{transform:scale(1.1)}.g-item:hover{border-color:var(--gold)}
+.g-item .gl{position:absolute;left:0;right:0;bottom:0;padding:18px;background:linear-gradient(0deg,rgba(8,8,8,.9),transparent);display:flex;justify-content:space-between;align-items:flex-end;text-align:left;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;opacity:0;transform:translateY(12px);transition:.5s}
+.g-item:hover .gl,.g-item:focus-visible .gl{opacity:1;transform:none}.g-item .gl b{font-family:var(--display);font-size:.95rem;letter-spacing:.04em;color:var(--gold)}
+.g-item .gl i{font-style:normal;width:34px;height:34px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-size:1.1rem;color:var(--gold)}
+.lb{position:fixed;inset:0;z-index:1500;background:rgba(4,4,4,.95);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:clamp(16px,4vw,60px)}
+.lb.open{display:flex}
+.lb figure{max-width:min(92vw,820px);width:100%;max-height:86vh;display:flex;flex-direction:column;gap:16px}
+.lb .lbimg{border:1px solid var(--gold);box-shadow:0 0 80px rgba(176,0,32,.4);overflow:hidden;aspect-ratio:3/4;max-height:72vh;margin:0 auto;width:auto;height:72vh;max-width:100%}.lb .lbimg svg{width:100%;height:100%}
+.lb figcaption{text-align:center;font-family:var(--serif);font-style:italic;font-size:1.3rem;color:var(--gold)}.lb figcaption span{display:block;font-family:var(--body);font-style:normal;font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;color:rgba(245,245,245,.6);margin-top:4px}
+.lb button{position:absolute;width:52px;height:52px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;font-size:1.4rem;transition:.3s;background:rgba(8,8,8,.6)}.lb button:hover{background:var(--gold);color:var(--black)}
+.lb .x{top:20px;right:20px}.lb .pv{left:20px;top:50%}.lb .nx{right:20px;top:50%}
+/* stats */
+.stats{padding:clamp(80px,12vw,160px) var(--pad);position:relative;background:radial-gradient(ellipse at 50% 50%,rgba(176,0,32,.16),transparent 65%),#0a0a0a;border-block:1px solid var(--line)}
+.stats__g{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:20px clamp(10px,2vw,36px);border-left:1px solid var(--line);text-align:left}.stat:first-child{border-left:0}
+.stat b{display:block;font-family:var(--display);font-weight:800;font-size:clamp(2.6rem,6.4vw,6.4rem);line-height:1;background:linear-gradient(180deg,#f6e7ae,var(--gold) 55%,#8a6a14);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:12px;font-size:.74rem;letter-spacing:.3em;text-transform:uppercase;color:rgba(245,245,245,.72)}
+/* testimonials */
+.testi{padding:clamp(100px,14vw,200px) 0 clamp(80px,10vw,140px);overflow:hidden}
+.testi__head{padding:0 var(--pad);display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:clamp(34px,5vw,64px)}
+.arrows{display:flex;gap:12px}.arrows button{width:58px;height:58px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;transition:.3s}.arrows button:hover{background:var(--gold);color:var(--black);box-shadow:0 0 30px rgba(212,175,55,.5)}.arrows svg{width:22px;height:12px}
+.tscroll{display:flex;gap:clamp(16px,2vw,32px);overflow-x:auto;scroll-snap-type:x mandatory;padding:12px var(--pad) 30px;scrollbar-width:none;-webkit-overflow-scrolling:touch;cursor:grab}.tscroll::-webkit-scrollbar{display:none}.tscroll.drag{cursor:grabbing;scroll-snap-type:none}
+.tcard{flex:none;scroll-snap-align:start;width:clamp(290px,34vw,470px);min-width:0;padding:clamp(26px,3vw,44px);border:1px solid transparent;background:linear-gradient(#0c0c0c,#0c0c0c) padding-box,linear-gradient(140deg,var(--gold),rgba(212,175,55,.15) 40%,var(--gold) 70%,rgba(176,0,32,.8)) border-box;position:relative;display:flex;flex-direction:column;gap:22px;transition:transform .5s,box-shadow .5s}
+.tcard:hover{transform:translateY(-8px);box-shadow:0 20px 60px rgba(176,0,32,.3)}
+.tcard::before{content:"“";position:absolute;right:26px;top:6px;font-family:var(--serif);font-size:7rem;line-height:1;color:rgba(212,175,55,.2)}
+.stars{display:flex;gap:4px;color:var(--gold)}.stars svg{width:16px;height:16px}
+.tcard blockquote{font-family:var(--serif);font-size:clamp(1.2rem,1.6vw,1.5rem);line-height:1.4;flex:1}
+.tcard footer{display:flex;align-items:center;gap:16px;border-top:1px solid var(--line);padding-top:20px}
+.av{width:54px;height:54px;border-radius:50%;overflow:hidden;border:1px solid var(--gold);flex:none}.av svg{width:100%;height:100%}
+.tcard footer b{display:block;font-family:var(--display);font-size:.95rem;text-transform:uppercase;letter-spacing:.04em}.tcard footer small{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.tprog{margin:10px var(--pad) 0;height:1px;background:rgba(245,245,245,.14)}.tprog i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--red),var(--gold));transform:scaleX(.2);transform-origin:left}
+/* CTA */
+.cta{position:relative;min-height:100vh;min-height:100svh;display:grid;place-items:center;text-align:center;padding:clamp(110px,14vw,200px) var(--pad);overflow:hidden;isolation:isolate}
+.cta__bg{position:absolute;inset:-6%;z-index:-2}.cta__bg svg{width:100%;height:100%}
+.cta::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 55%,rgba(8,8,8,.3),rgba(8,8,8,.8) 78%),linear-gradient(180deg,var(--black),transparent 20%,transparent 80%,var(--black))}
+.cta .eyebrow{justify-content:center}.cta .eyebrow::after{content:"";width:46px;height:1px;background:var(--gold)}
+.cta h2{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(2.6rem,9.2vw,10rem);line-height:.9;letter-spacing:-.03em;margin:30px 0 clamp(30px,5vw,56px)}
+.cta__note{margin-top:26px;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(245,245,245,.65)}
+/* footer */
+.foot{background:var(--black);padding:clamp(60px,8vw,110px) var(--pad) 28px;position:relative}
+.gold-line{height:1px;background:linear-gradient(90deg,transparent,var(--gold) 20%,var(--gold) 80%,transparent);opacity:.7}
+.foot__g{display:grid;grid-template-columns:1.5fr 1fr 1.2fr 1.1fr;gap:clamp(28px,4vw,64px);padding:clamp(40px,5vw,70px) 0}
+.foot h4{font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:20px;font-weight:700}
+.foot ul{list-style:none;display:grid;gap:10px}.foot a:hover{color:var(--gold)}
+.foot p,.foot li{font-size:.92rem;color:rgba(245,245,245,.72)}
+.foot .logo{font-size:1.6rem;margin-bottom:18px}
+.foot address{font-style:normal;display:grid;gap:10px;font-size:.92rem;color:rgba(245,245,245,.72)}
+.hrs li{display:flex;justify-content:space-between;gap:14px;border-bottom:1px dashed rgba(245,245,245,.12);padding-bottom:8px}.hrs span:last-child{color:var(--white)}
+.social{display:flex;gap:12px;margin-top:22px}
+.foot__b{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:26px;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(245,245,245,.45)}
+.foot__big{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(3rem,15.5vw,17rem);line-height:.8;letter-spacing:-.04em;text-align:center;color:transparent;-webkit-text-stroke:1px rgba(212,175,55,.35);margin:10px 0 0;user-select:none;white-space:nowrap;overflow:hidden}
+/* responsive */
+@media (max-width:1024px){.masonry{columns:2}.foot__g{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}.about__vis{max-width:520px;width:100%;margin:0 auto}}
+@media (max-width:900px){.nav__links,.nav__book{display:none}.burger{display:block}.hero__side,.hero__scroll{display:none}.stats__g{grid-template-columns:1fr 1fr;row-gap:30px}.stat:nth-child(3){border-left:0}.sc-dots{display:none}}
+@media (max-width:600px){.masonry{columns:2;column-gap:10px}.g-item{margin-bottom:10px}.foot__g{grid-template-columns:1fr}.hero__cta .btn{padding:16px 22px;font-size:.68rem}.hero__sub{max-width:24ch}.acard:nth-child(n){margin-top:0}.h-hint{display:none}.lb .pv{left:8px}.lb .nx{right:8px}.lb .lbimg{height:auto;width:100%}}
+@media (prefers-reduced-motion:reduce){.grain,.marquee__t,.glow-pulse,.hero__scroll::after{animation:none}}
+.nogl #heroCanvas,.nogl #scCanvas{display:none}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="cur" id="cur" aria-hidden="true"></div><div class="cur-glow" id="curGlow" aria-hidden="true"></div>
+
+<div class="loader" id="loader" role="status" aria-live="polite"><div class="loader__in"><div class="loader__logo">INK <b>LEGACY</b></div><div class="loader__bar"><i id="loadBar"></i></div><div class="loader__n"><span id="loadN">0</span>%</div></div></div>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#home" aria-label="INK LEGACY home">
+    <svg viewBox="0 0 32 32" fill="none" stroke="#D4AF37" stroke-width="1.6" aria-hidden="true"><path d="M16 2c-6 0-10 4-10 10 0 4 2 6 3 8v4h4v4h6v-4h4v-4c1-2 3-4 3-8 0-6-4-10-10-10z"/><circle cx="12" cy="13" r="2.2" fill="#B00020" stroke="none"/><circle cx="20" cy="13" r="2.2" fill="#B00020" stroke="none"/><path d="M16 17l-1.6 3h3.2z"/></svg>
+    <span>INK <b>LEGACY</b></span></a>
+  <nav aria-label="Primary"><ul class="nav__links">
+    <li><a href="#home" class="act">Home</a></li><li><a href="#about">About</a></li><li><a href="#artists">Artists</a></li><li><a href="#styles">Tattoo Styles</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+  <a href="#contact" class="btn btn--red nav__book glow-pulse magnetic">Book Now</a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+</header>
+<div class="menu" id="menu" aria-hidden="true">
+  <a href="#home">Home</a><a href="#about">About</a><a href="#artists">Artists</a><a href="#styles">Tattoo Styles</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+  <a href="#contact" class="btn btn--red">Book Now</a>
+</div>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero" id="home" aria-label="Hero">
+  <canvas id="heroCanvas" aria-label="Interactive 3D tattooed skull" role="img"></canvas>
+  <div class="hero__fallback" data-art="skull" data-bg="red"></div>
+  <div class="hero__vig"></div>
+  <div class="hero__scroll">Scroll</div><div class="hero__side">Est. 2009 · Custom Tattoo Studio</div>
+  <div class="hero__content">
+    <h1 id="heroTitle" aria-label="Ink is forever."><span class="l1">INK IS</span><span class="l2">FOREVER.</span></h1>
+    <div class="hero__row">
+      <p class="hero__sub" id="heroSub">Where Art Meets Skin. Where Stories Become Permanent.</p>
+      <div class="hero__cta" id="heroCta"><a href="#work" class="btn magnetic">Explore Our Art <svg class="arr" viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 5h21M17 1l4 4-4 4"/></svg></a><a href="#contact" class="btn btn--red magnetic">Book Your Session</a></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee__t" id="mq"></div></div>
+
+<!-- ABOUT -->
+<section class="about" id="about" aria-labelledby="aboutH">
+  <div class="about__txt">
+    <div class="eyebrow">The Studio</div>
+    <h2 class="h2" id="aboutH" data-split="words">A Legacy <em>written</em> in ink</h2>
+    <p class="about__st" id="aboutSt">We don’t stamp designs. We sit with your story, draw it from nothing, and carry it onto skin with the patience of a sculptor and the nerve of a painter. Every piece is custom, every line is intentional, and every client leaves with something that will outlive trends.</p>
+    <div class="about__more"><div><b>Sterile</b>Single-use needles</div><div><b>Private</b>Closed suites</div><div><b>Lifetime</b>Touch-up care</div></div>
+  </div>
+  <div class="about__vis" data-reveal>
+    <div class="frame hreveal-m" id="aboutFrame"><div data-art="japanese" data-bg="red" style="width:100%;height:100%"></div></div>
+    <div class="frame frame2"><div data-art="skull" data-bg="dark" style="width:100%;height:100%"></div></div>
+  </div>
+</section>
+
+<!-- HORIZONTAL: SIGNATURE WORK -->
+<section class="hsec work" id="work" aria-label="Signature work">
+  <div class="h-track">
+    <div class="panel-intro"><div class="eyebrow">Signature Work</div><h2 class="h2" data-split="words">Art that <em>never</em> fades</h2><p class="lead">Scroll to walk through the pieces that built our name — each one drawn from scratch for the person wearing it.</p></div>
+    <article class="acard"><div class="media hreveal"><div class="hpar" data-art="realism" data-bg="skin"></div></div><div class="cap"><h3>The Watcher</h3><span class="no">01</span></div></article>
+    <article class="acard"><div class="media hreveal"><div class="hpar" data-art="japanese" data-bg="red"></div></div><div class="cap"><h3>Crimson Tide</h3><span class="no">02</span></div></article>
+    <article class="acard"><div class="media hreveal"><div class="hpar" data-art="skull" data-bg="dark"></div></div><div class="cap"><h3>Memento</h3><span class="no">03</span></div></article>
+    <article class="acard"><div class="media hreveal"><div class="hpar" data-art="neotraditional" data-bg="gold"></div></div><div class="cap"><h3>Gilded Heart</h3><span class="no">04</span></div></article>
+    <div class="photo-panel" role="img" aria-label="A fully tattooed forearm lit in crimson and gold"><div class="hpar" id="photoArt"></div><div class="photo-panel__t"><div class="eyebrow">Full Sleeve · 42 Hours</div><h2 class="h2">Skin is the <em>canvas.</em></h2></div></div>
+    <div class="panel-end"><h2 class="h2">Your <em>story</em> is next.</h2><p class="lead" style="margin:18px 0 28px">Keep scrolling — meet the hands behind the art.</p></div>
+  </div>
+  <div class="h-progress" aria-hidden="true"><i></i></div><div class="h-hint" aria-hidden="true">Scroll →</div>
+</section>
+
+<!-- 3D SHOWCASE -->
+<section class="showcase" id="showcase" aria-label="3D tattoo showcase">
+  <canvas id="scCanvas" aria-label="3D models: tattooed arm, tattooed skull and a gold tattoo machine" role="img"></canvas>
+  <div class="showcase__fb" data-art="skull" data-bg="red"></div>
+  <div class="showcase__ui">
+    <div><div class="eyebrow">3D Showcase</div><h2 class="h2" data-split="words">Ink in <em>three</em> dimensions</h2></div>
+    <div class="sc-steps" id="scSteps">
+      <div class="sc-step on"><b>01 · The Sleeve</b><p>A full custom sleeve — waves, peonies and a serpent — mapped around the arm. Move your mouse to tilt it.</p></div>
+      <div class="sc-step"><b>02 · The Memento</b><p>Gold-lined mandala work across a polished skull. Blackwork, red accents and fine detail.</p></div>
+      <div class="sc-step"><b>03 · The Machine</b><p>Hand-built coil machines. Gold, copper and steel — tuned by the artist who holds it.</p></div>
+    </div>
+  </div>
+  <div class="sc-dots" id="scDots" aria-hidden="true"><span class="on">ARM</span><span>SKULL</span><span>MACHINE</span></div>
+</section>
+
+<!-- STYLES -->
+<section class="hsec styles" id="styles" aria-label="Tattoo styles">
+  <div class="h-track" id="stylesTrack">
+    <div class="panel-intro"><div class="eyebrow">Tattoo Styles</div><h2 class="h2" data-split="words">Eight <em>languages</em> of ink</h2><p class="lead">Whatever you speak — we’re fluent. Hover a card, feel the glow.</p></div>
+  </div>
+  <div class="h-progress" aria-hidden="true"><i></i></div><div class="h-hint" aria-hidden="true">Scroll →</div>
+</section>
+
+<!-- ARTISTS -->
+<section class="hsec artists" id="artists" aria-label="Our artists">
+  <div class="h-track" id="artistsTrack">
+    <div class="panel-intro"><div class="eyebrow">Our Artists</div><h2 class="h2" data-split="words">Hands that <em>remember</em></h2><p class="lead">Ten masters. One standard. Meet five of the people who’ll draw your next piece.</p></div>
+  </div>
+  <div class="h-progress" aria-hidden="true"><i></i></div><div class="h-hint" aria-hidden="true">Scroll →</div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery" aria-labelledby="galH">
+  <div class="gallery__head"><div><div class="eyebrow">Featured Gallery</div><h2 class="h2" id="galH" data-split="words" style="margin-top:22px">Fresh <em>from</em> the chair</h2></div><p class="lead" data-reveal>Tap any piece to expand. Every tattoo here was healed, photographed and signed off by its owner.</p></div>
+  <div class="masonry" id="masonry"></div>
+</section>
+
+<!-- STATS -->
+<section class="stats" id="stats" aria-label="Studio statistics"><div class="stats__g">
+  <div class="stat"><b data-n="5000" data-s="+">0</b><span>Happy Clients</span></div>
+  <div class="stat"><b data-n="15" data-s="+">0</b><span>Years Experience</span></div>
+  <div class="stat"><b data-n="10" data-s="+">0</b><span>Professional Artists</span></div>
+  <div class="stat"><b data-n="100" data-s="%">0</b><span>Custom Artwork</span></div>
+</div></section>
+
+<!-- TESTIMONIALS -->
+<section class="testi" id="reviews" aria-labelledby="tH">
+  <div class="testi__head"><div><div class="eyebrow">Testimonials</div><h2 class="h2" id="tH" data-split="words" style="margin-top:22px">Worn with <em>pride</em></h2></div>
+    <div class="arrows"><button id="tPrev" aria-label="Previous reviews"><svg viewBox="0 0 22 12" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M22 6H1M5 1L1 6l4 5"/></svg></button><button id="tNext" aria-label="Next reviews"><svg viewBox="0 0 22 12" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 6h21M17 1l4 5-4 5"/></svg></button></div></div>
+  <div class="tscroll" id="tscroll" tabindex="0" aria-label="Customer reviews, scroll horizontally"></div>
+  <div class="tprog" aria-hidden="true"><i id="tbar"></i></div>
+</section>
+
+<!-- CTA -->
+<section class="cta" id="contact" aria-labelledby="ctaH">
+  <div class="cta__bg" id="ctaBg" aria-hidden="true"></div>
+  <div><div class="eyebrow">Book Your Consultation</div>
+  <h2 id="ctaH" data-split="words">Your next <span class="g">masterpiece</span> starts here.</h2>
+  <a href="#contact" class="btn btn--red btn--lg glow-pulse magnetic" id="bookBtn">Book Your Tattoo Session <svg class="arr" viewBox="0 0 22 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 5h21M17 1l4 4-4 4"/></svg></a>
+  <p class="cta__note">Free design consultation · Deposits secure your date</p></div>
+</section>
+</main>
+
+<footer class="foot" id="footer">
+  <div class="gold-line"></div>
+  <div class="foot__g">
+    <div><a class="logo" href="#home">INK <b>LEGACY</b></a><p style="max-width:30ch">Luxury custom tattooing. Where art meets skin and stories become permanent.</p>
+      <div class="social" aria-label="Social media">
+        <a class="ig" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
+        <a class="ig" href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a>
+        <a class="ig" href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor"/></svg></a>
+        <a class="ig" href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5M14 3c0 2.5 2 4.5 5 4.5"/></svg></a>
+      </div></div>
+    <div><h4>Navigate</h4><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#artists">Artists</a></li><li><a href="#styles">Tattoo Styles</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#contact">Contact</a></li></ul></div>
+    <div><h4>Contact</h4><address><span>128 Obsidian Row, Studio 4<br>Your City, ST 00000</span><a href="tel:+10000000000">+1 (000) 000-0000</a><a href="mailto:book@inklegacy.studio">book@inklegacy.studio</a></address></div>
+    <div><h4>Opening Hours</h4><ul class="hrs"><li><span>Mon – Thu</span><span>11am – 8pm</span></li><li><span>Fri – Sat</span><span>10am – 10pm</span></li><li><span>Sunday</span><span>By appointment</span></li></ul></div>
+  </div>
+  <div class="gold-line"></div>
+  <div class="foot__big" aria-hidden="true">INK LEGACY</div>
+  <div class="foot__b"><span>© 2026 INK LEGACY Tattoo Studio</span><span>Ink is forever.</span></div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Tattoo gallery viewer">
+  <button class="x" id="lbX" aria-label="Close">✕</button><button class="pv" id="lbP" aria-label="Previous">←</button><button class="nx" id="lbN" aria-label="Next">→</button>
+  <figure><div class="lbimg" id="lbImg"></div><figcaption id="lbCap"></figcaption></figure>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="art.js"></script>
+<script src="scenes.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
